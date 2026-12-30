@@ -1,0 +1,41 @@
+JOM TRAVEL DIY: PANDUAN PEMASANGAN
+Hak cipta terpelihara CikguBella
+
+LANGKAH 1. JADIKAN GOOGLE SHEET PERIBADI (WAJIB)
+1. Buka Google Sheet "aplikasi travel diy".
+2. Tekan Share. Di bahagian General access, tukar "Anyone with the link" kepada "Restricted".
+Pengguna app tidak perlukan akses Sheet. Selagi Sheet terbuka, pendaftaran dan simpanan pasport akan ditolak.
+
+LANGKAH 2. PASANG KOD PANGKALAN DATA
+1. Dalam Sheet itu, pilih Extensions > Apps Script.
+2. Padam kod yang ada, kemudian tampal semua isi fail google-apps-script/Code.gs. Tekan Save.
+3. Pilih fungsi "sediakan", tekan Run, dan benarkan akses yang diminta (Sheet, hantar e-mel, sambungan luar).
+   Tab PENGGUNA dan DATA akan muncul dalam Sheet.
+   Jika keluar "BELUM SELAMAT", ulang Langkah 1 dan Run semula.
+
+LANGKAH 3. DAPATKAN PAUTAN PANGKALAN DATA
+1. Tekan Deploy > New deployment > ikon gear > Web app.
+2. Execute as: Me. Who has access: Anyone. Tekan Deploy.
+3. Salin pautan Web app yang berakhir dengan /exec.
+
+LANGKAH 4. SAMBUNGKAN APLIKASI
+1. Buka fail github/index.html dengan Notepad. Cari const API_URL di bahagian atas.
+2. Tampal pautan tadi di antara tanda petikan: const API_URL = 'https://script.google.com/macros/s/.../exec';
+3. Simpan fail.
+
+LANGKAH 5. MUAT NAIK KE GITHUB
+1. Cipta repository baharu di GitHub (Public).
+2. Muat naik fail index.html DAN folder "img" yang berada DI DALAM folder "github". Jangan muat naik Code.gs.
+3. Settings > Pages > Deploy from a branch > main > /(root) > Save.
+4. Selepas beberapa minit, app boleh dibuka di https://NAMA-ANDA.github.io/NAMA-REPOSITORY/
+
+LANGKAH 6. UJI SEBELUM DIKONGSI
+Daftar satu akaun, masukkan kod dari e-mel, simpan satu trip, log keluar dan log masuk semula.
+Cuba juga "Lupa kata laluan?".
+
+PERKARA PENTING
+- Jangan ubah atau padam lajur dan baris dalam tab PENGGUNA dan DATA secara manual.
+- Jangan padam "RAHSIA" dalam Project Settings > Script Properties. Tanpanya semua log masuk dan dokumen tidak boleh dibuka lagi.
+- Akaun Gmail biasa boleh menghantar kira-kira 100 e-mel kod sehari.
+- Jika Code.gs dikemas kini: Deploy > Manage deployments > Edit > New version > Deploy, supaya pautan kekal sama.
+- Pasport, visa, penerbangan, penginapan, insurans dan pengangkutan disulitkan. Trip, nama ahli, bajet dan senarai semak boleh dibaca oleh pemilik Sheet.

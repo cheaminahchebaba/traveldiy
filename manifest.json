@@ -1,0 +1,25 @@
+{
+  "name": "Jom Travel DIY",
+  "short_name": "Jom Travel DIY",
+  "description": "Perancang trip DIY ke sembilan negara Asia",
+  "lang": "ms",
+  "start_url": "../index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#04323f",
+  "icons": [
+    {
+      "src": "app-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "app-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "scope": "../"
+}
